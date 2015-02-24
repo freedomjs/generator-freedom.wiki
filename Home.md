@@ -1,5 +1,4 @@
 # generator-freedom - a freedom.js Yeoman generator
-===================================================
 
 ## Introduction and Overview
 This repository contains generator-freedom, a [Yeoman](http://yeoman.io/)-powered generator to facilitate development of [freedom.js](http://www.freedomjs.org/) web applications. If you are already familiar with Yeoman and other common JavaScript tools (such as [npm](https://www.npmjs.com/) and [Grunt](http://gruntjs.com/)) then getting started is pretty simple:
@@ -19,7 +18,7 @@ From there just select options and the generator will do the rest. Specifically,
       2. Create a Gruntfile with some useful tasks (installing needed npm packages)
       3. Install Bootstrap from bower (specifically, fire up the official [generator-bootstrap](https://github.com/yeoman/generator-bootstrap) as a composed generator)
 
-If the above sounds comfortable enough to you then just give it a go - if you have more questions then read on for more details.
+If the above sounds comfortable enough to you then just give it a go - if you have questions then read on for more details.
 
 ## Detailed Setup
 For those newer to the JavaScript ecosystem, here's some pointers on how to set up a proper development environment. Note that this is *not* freedom.js-specific, nor are these recommendations necessarily the only way to do things. Still they should provide a useful starting point and allow you to then go on to develop with freedom.js or other JavaScript frameworks.
