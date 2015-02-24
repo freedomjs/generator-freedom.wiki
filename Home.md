@@ -1,5 +1,5 @@
 # generator-freedom
-Yeoman generator for freedom apps
+Yeoman generator for freedom.js apps
 
 ## Introduction and Overview
 This repository contains generator-freedom, a [Yeoman](http://yeoman.io/)-powered generator to facilitate development of [freedom.js](http://www.freedomjs.org/) web applications. If you are already familiar with Yeoman and other common JavaScript tools (such as [npm](https://www.npmjs.com/) and [Grunt](http://gruntjs.com/)) then getting started is pretty simple:
