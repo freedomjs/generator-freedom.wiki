@@ -17,7 +17,7 @@ From there just select options and the generator will do the rest. Specifically,
 3. Optionally do some other things:
       1. Initiate a git repository with appropriate .gitignore
       2. Create a Gruntfile with some useful tasks (installing needed npm packages)
-      3. Install Bootstrap from bower (specifically, fire up the official [generator-bootstrap](https://github.com/yeoman/generator-bootstrap) as a composed generator)
+      3. [Generate a license](https://github.com/davejamesmiller/generator-licensetxt)
 
 If the above sounds comfortable enough to you then just give it a go - if you have questions then read on for more details.
 
